@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Env files (NEVER commit secrets)
+.env
+.env.local
+*.env
+
+# Captures (raw network logs may contain sensitive data)
+.captures/
+captures/
+
+# Skill build artifacts
+*.skill
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
